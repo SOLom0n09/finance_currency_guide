@@ -7,10 +7,10 @@ A small React + Node app I made for looking at currency rates week by week. You 
 ## What it does
 
 - Pulls 13 weekly snapshots of exchange rates against the US dollar from the fawazahmed0 currency API.
-- Converter for 11 currencies (including gold), with a slider to move back through the weeks.
-- Short stories about the Kuwaiti dinar, Bahraini dinar, Omani rial, Jordanian dinar and British pound.
-- Line charts of five big currencies against the Uzbek som.
-- A table with the five high-value currencies showing USD, som, grams of gold, change and swing.
+- Converter for 11 currencies (including gold). Pick a start week and an end week to see how the price changed, plus the lowest, highest and swing for that time.
+- A ranking of five high-value currencies first, then a short card for each one.
+- A clearer look at the steady, pegged currencies with mini charts and plain-English notes on how to read them.
+- One combined chart showing five big currencies against the Uzbek som in different colours, with a hover readout and a table underneath.
 - The server keeps the rates in memory for 6 hours so reloading the page does not refetch everything.
 
 ## How to run it

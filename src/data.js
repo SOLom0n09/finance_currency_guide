@@ -38,3 +38,12 @@ export const STORIES = {
     more: "It lost the top spot to the dollar in the 1900s, went decimal in 1971 and now floats freely.",
   },
 };
+
+// Short plain-English notes for the steady currency cards
+export const CALM = {
+  kwd: "Kuwait pegs the dinar to a basket of currencies, so it moves a little more than a dollar peg.",
+  bhd: "Bahrain fixes the dinar to the dollar at 0.376. That is why its line is almost flat.",
+  omr: "Oman fixes the rial to the dollar at 0.3845. The small bumps come from the daily market rate.",
+  jod: "Jordan fixes the dinar to the dollar at 0.709. The central bank works to keep it right there.",
+  gbp: "The pound floats freely, so it can move a few percent over a couple of months.",
+};
